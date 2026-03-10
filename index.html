@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+                body{
+                    display: flex;
+                    background-color: white;
+                }
+                .homik{
+                    width: 500px;
+                    height: 300px;
+                    display: flex;
+                    margin: 0 auto;
+                    align-items: center;
+                }
+            
+                
+                .up{
+                    background-color: blue;
+                    font-family: cursive;
+                    color: white;
+                    /* width: 100px;
+                    height: 50px; */
+                    display: flex;
+                    align-items: center;
+                    flex-direction: column;
+                    border: 2px solid black;
+                }
+                .rax{
+                    display: flex;
+                    font-size:50px;
+                    margin: 0 auto;
+                    color: mediumblue;
+                    border-radius: 20px;
+                }
+                #musicBtn{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    font-size: 30px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+}
+.secretbut{
+    background-color: white;
+    width: 30px;
+    height: 30px;
+    color: red;
+    
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+nav{
+    overflow-y: scroll;
+    max-height: 700px;
+}
+    </style>
+</head>
+<body>
+    
+
+<img src="vet.png" alt="хомяк" class="homik" id="homik">
+<p class="rax">Віталіки(пуки): <span id="score">0</span></p>
+<audio id="bgMusic" loop>
+    <source src="Brian Crain - Perfect Rainbow.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicBtn">▶</button>
+<nav class="shop">
+    <div class="up" id="up"><h1>Купити апдейт<br>ціна:150<br> +3 </h1></div>
+   <div class="up" id="up2"><h1>Купити апдейт 2<br>ціна:500<br> +10 </h1></div>
+     <div class="up" id="up3"><h1>Купити апдейт 3<br>ціна:2000<br> +30 </h1></div>
+      <div class="up" id="up4"><h1>Купити апдейт 4<br>ціна:10000<br> +100 </h1></div>
+       <div class="up" id="up5"><h1>Купити апдейт 5<br>ціна:50000<br> +300 </h1></div>
+        <div class="up" id="au"><h1>Автоматизація<br>ціна:300<br> +1t\s </h1></div>
+        <div class="up" id="au2"><h1>Автоматизація 2 <br>ціна:1000<br> +10t\s </h1></div>
+        <div class="up" id="au3"><h1>Автоматизація 3<br>ціна:10000<br> +50t\s </h1></div>
+        <div class="up" id="au4"><h1>Автоматизація 4<br>ціна:30000<br> +100t\s </h1></div>
+        <div class="up" id="au5"><h1>Автоматизація 5<br>ціна:50000<br> +200t\s </h1></div>
+         <div class="up" id="puk"><h1>???<br>ціна:250000<br> ??? </h1></div>
+</nav>
+    <div class="secretbut" id="secretbut"><p>A</p></div>
+    <script src="vitalic.js"></script>
+</body>
+</html>
